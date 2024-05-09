@@ -49,16 +49,13 @@ classDiagram
     Animal: +isMammal()
     Animal: +mate()
     class Duck{
-        +String beakColor
-        +swim()
-        +quack()
+        beakColor        
     }
     class Fish{
-        -int sizeInFeet
-        -canEat()
+       sizeInFeet
     }
     class Zebra{
-        +bool is_wild
-        +run()
+        is_wild
+        
     }
 ```
