@@ -4,7 +4,7 @@ Esta wiki contiene la documentación del proyecto del grupo DP1-YYYY-GX-XZ. Dich
 
 1. [[Análisis de requisitos del sistema|Análisis-de-requisistos-del-sistema]]
 
-2. Diseño del sistema
+2. [[Diseño del sistema]]
 
 3. Plan de pruebas del sistema
 
