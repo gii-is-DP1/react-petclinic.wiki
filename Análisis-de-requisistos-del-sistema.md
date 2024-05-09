@@ -24,7 +24,7 @@ _Ej3: Administrador: Dueño de la clínica que se encarga de dar de alta veterin
 
 A continuación se definen  todas las historias de usuario a implementar usando la siguiente plantilla:
 
-### HU-(ISSUE#ID): <Nombre>
+### HU-(ISSUE#ID): < Nombre > - [Enlace a la Issue asociada a la historia de usuario]()
 Descripción de la historia siguiendo el esquema:  "Como <rol> quiero que el sistema <funcionalidad>  para poder <objetivo/beneficio>."
 …
 Mockup de Interfaz de usuario de la historia
