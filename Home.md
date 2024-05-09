@@ -2,10 +2,10 @@
 
 Esta wiki contiene la documentación del proyecto del grupo DP1-YYYY-GX-XZ. Dicha documentación se compone de 4 entregables distintos:
 
-1. Documento de Análisis de Requisitos del sistema
+1. Análisis de Requisitos del sistema
 
-2. Documento de Diseño del sistema
+2. Diseño del sistema
 
-3. Documento de l plan de pruebas del sistema
+3. Plan de pruebas del sistema
 
-4. Documento de gestión del desarrollo del proyecto
+4. Gestión del desarrollo del proyecto
