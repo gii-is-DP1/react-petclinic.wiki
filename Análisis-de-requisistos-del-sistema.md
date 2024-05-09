@@ -10,7 +10,7 @@ En esta sección debes describir de manera general cual es la funcionalidad del 
 
 ## Tipos de Usuarios / Roles
 
-<Nombre Rol>: <Breve descripción del rol>
+< Nombre Rol >: < Breve descripción del rol >
 
 _Ej1: Propietario: Dueño de una o varias mascota que viene a la clínica para mantenerla sana y cuidar de su salud._
 
