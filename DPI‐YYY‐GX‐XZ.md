@@ -6,6 +6,6 @@ Esta wiki contiene la documentación del proyecto del grupo DP1-YYYY-GX-XZ. Dich
 
 2. [[Diseño del sistema]]
 
-3. Plan de pruebas del sistema
+3. [[Plan de pruebas del sistema]]
 
-4. Gestión del desarrollo del proyecto
+4. [[Gestión del desarrollo del proyecto]]
